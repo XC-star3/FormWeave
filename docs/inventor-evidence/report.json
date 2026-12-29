@@ -1,0 +1,655 @@
+{
+  "mounting-plate": [
+    {
+      "volume_mm3": 75723.53984648405,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          120.0,
+          80.0,
+          8.0
+        ]
+      ],
+      "cylinders": 8,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "plate_length",
+      "value": 160,
+      "volume_mm3": 101323.53984648407,
+      "bounds_mm": [
+        [
+          0.0,
+          -3.821045009664276e-30,
+          0.0
+        ],
+        [
+          160.0,
+          80.00000000000001,
+          8.0
+        ]
+      ],
+      "cylinders": 8,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "plate_thickness",
+      "value": 10,
+      "volume_mm3": 126654.42480810509,
+      "bounds_mm": [
+        [
+          0.0,
+          -3.821045009664276e-30,
+          0.0
+        ],
+        [
+          160.0,
+          80.00000000000001,
+          10.0
+        ]
+      ],
+      "cylinders": 8,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "hole_diameter",
+      "value": 8,
+      "volume_mm3": 125774.77886509991,
+      "bounds_mm": [
+        [
+          0.0,
+          -3.821045009664276e-30,
+          0.0
+        ],
+        [
+          160.0,
+          80.00000000000001,
+          10.0
+        ]
+      ],
+      "cylinders": 8,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "plate_length",
+      "value": 120,
+      "volume_mm3": 93774.77886509988,
+      "bounds_mm": [
+        [
+          0.0,
+          -3.7799585041840144e-30,
+          0.0
+        ],
+        [
+          120.0,
+          80.0,
+          10.0
+        ]
+      ],
+      "cylinders": 8,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "plate_thickness",
+      "value": 8,
+      "volume_mm3": 75019.82309207991,
+      "bounds_mm": [
+        [
+          0.0,
+          -3.7799585041840144e-30,
+          0.0
+        ],
+        [
+          120.0,
+          80.0,
+          8.0
+        ]
+      ],
+      "cylinders": 8,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "hole_diameter",
+      "value": 6,
+      "volume_mm3": 75723.53984648405,
+      "bounds_mm": [
+        [
+          0.0,
+          -3.7799585041840144e-30,
+          0.0
+        ],
+        [
+          120.0,
+          80.0,
+          8.0
+        ]
+      ],
+      "cylinders": 8,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    }
+  ],
+  "flange": [
+    {
+      "volume_mm3": 38855.21793959856,
+      "bounds_mm": [
+        [
+          -40.0,
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          40.0,
+          8.0
+        ]
+      ],
+      "cylinders": 7,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "bolt_count",
+      "value": 8,
+      "volume_mm3": 38402.82859748163,
+      "bounds_mm": [
+        [
+          -40.0,
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          40.0,
+          8.0
+        ]
+      ],
+      "cylinders": 9,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "bolt_count",
+      "value": 6,
+      "volume_mm3": 38855.21793959856,
+      "bounds_mm": [
+        [
+          -40.0,
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          40.0,
+          8.0
+        ]
+      ],
+      "cylinders": 7,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    }
+  ],
+  "shaft": [
+    {
+      "volume_mm3": 10180.854592733347,
+      "bounds_mm": [
+        [
+          0.0,
+          -10.0,
+          -10.0
+        ],
+        [
+          55.0,
+          10.0,
+          10.0
+        ]
+      ],
+      "cylinders": 2,
+      "sketch_status": [
+        51713
+      ]
+    },
+    {
+      "parameter": "head_radius",
+      "value": 12,
+      "volume_mm3": 16011.650557796016,
+      "bounds_mm": [
+        [
+          0.0,
+          -12.000000000000002,
+          -12.000000000000002
+        ],
+        [
+          55.0,
+          12.000000000000002,
+          12.000000000000002
+        ]
+      ],
+      "cylinders": 2,
+      "sketch_status": [
+        51713
+      ]
+    },
+    {
+      "parameter": "head_radius",
+      "value": 10,
+      "volume_mm3": 10180.854592733347,
+      "bounds_mm": [
+        [
+          0.0,
+          -10.0,
+          -10.0
+        ],
+        [
+          55.0,
+          10.0,
+          10.0
+        ]
+      ],
+      "cylinders": 2,
+      "sketch_status": [
+        51713
+      ]
+    }
+  ],
+  "array": [
+    {
+      "volume_mm3": 63057.52220392302,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          100.0,
+          80.0,
+          8.0
+        ]
+      ],
+      "cylinders": 6,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "columns",
+      "value": 4,
+      "volume_mm3": 62743.36293856403,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          100.0,
+          80.0,
+          8.0
+        ]
+      ],
+      "cylinders": 8,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "rows",
+      "value": 3,
+      "volume_mm3": 62115.04440784604,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          100.0,
+          80.0,
+          8.0
+        ]
+      ],
+      "cylinders": 12,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "step_x",
+      "value": 15,
+      "volume_mm3": 62115.04440784604,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          100.0,
+          80.0,
+          8.0
+        ]
+      ],
+      "cylinders": 12,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "step_y",
+      "value": 15,
+      "volume_mm3": 62115.04440784604,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          100.0,
+          80.0,
+          8.0
+        ]
+      ],
+      "cylinders": 12,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "columns",
+      "value": 3,
+      "volume_mm3": 62586.283305884535,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          100.0,
+          80.0,
+          8.0
+        ]
+      ],
+      "cylinders": 9,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "rows",
+      "value": 2,
+      "volume_mm3": 63057.52220392302,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          100.0,
+          80.0,
+          8.0
+        ]
+      ],
+      "cylinders": 6,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "step_x",
+      "value": 20,
+      "volume_mm3": 63057.52220392302,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          100.0,
+          80.0,
+          8.0
+        ]
+      ],
+      "cylinders": 6,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    },
+    {
+      "parameter": "step_y",
+      "value": 20,
+      "volume_mm3": 63057.52220392302,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          100.0,
+          80.0,
+          8.0
+        ]
+      ],
+      "cylinders": 6,
+      "sketch_status": [
+        51713,
+        51713
+      ]
+    }
+  ],
+  "boolean-join": [
+    {
+      "volume_mm3": 1500.0,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          15.0,
+          10.0,
+          10.0
+        ]
+      ],
+      "cylinders": 0,
+      "sketch_status": [
+        51714,
+        51714
+      ]
+    }
+  ],
+  "boolean-cut": [
+    {
+      "volume_mm3": 500.0,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          10.0,
+          10.0
+        ]
+      ],
+      "cylinders": 0,
+      "sketch_status": [
+        51714,
+        51714
+      ]
+    }
+  ],
+  "boolean-intersect": [
+    {
+      "volume_mm3": 500.0,
+      "bounds_mm": [
+        [
+          5.0,
+          0.0,
+          0.0
+        ],
+        [
+          10.0,
+          10.0,
+          10.0
+        ]
+      ],
+      "cylinders": 0,
+      "sketch_status": [
+        51714,
+        51714
+      ]
+    }
+  ],
+  "cube": {
+    "volume_mm3": 1000.0,
+    "features": [
+      {
+        "name": "\u62c9\u4f381",
+        "health": 11778
+      }
+    ]
+  },
+  "enclosure": {
+    "volume_mm3": 30716.106096521045,
+    "features": [
+      {
+        "name": "\u62c9\u4f381",
+        "health": 11778
+      },
+      {
+        "name": "\u5706\u89d21",
+        "health": 11778
+      },
+      {
+        "name": "Shell_Inside",
+        "health": 11778
+      }
+    ]
+  },
+  "bracket": {
+    "volume_mm3": 14037.942495882678,
+    "features": [
+      {
+        "name": "\u62c9\u4f381",
+        "health": 11778
+      },
+      {
+        "name": "\u5b541",
+        "health": 11778
+      }
+    ]
+  },
+  "bushing": {
+    "volume_mm3": 12644.910430698917,
+    "features": [
+      {
+        "name": "\u62c9\u4f381",
+        "health": 11778
+      },
+      {
+        "name": "\u62c9\u4f382",
+        "health": 11778
+      }
+    ]
+  },
+  "assembly": {
+    "bom": {
+      "bom": {
+        "Base": 1,
+        "Rotor": 1
+      },
+      "scope": "top-level occurrences"
+    },
+    "motion": {
+      "samples": [
+        {
+          "position": {
+            "joint": "Pivot",
+            "unit": "deg",
+            "value": 0.0,
+            "min": null,
+            "max": null
+          },
+          "interference": []
+        },
+        {
+          "position": {
+            "joint": "Pivot",
+            "unit": "deg",
+            "value": 35.0,
+            "min": null,
+            "max": null
+          },
+          "interference": []
+        },
+        {
+          "position": {
+            "joint": "Pivot",
+            "unit": "deg",
+            "value": 90.0,
+            "min": null,
+            "max": null
+          },
+          "interference": []
+        }
+      ],
+      "restored": true
+    },
+    "joints": [
+      {
+        "name": "Pivot",
+        "kind": 102402,
+        "health": 11778,
+        "first": "Base",
+        "second": "Rotor"
+      }
+    ],
+    "reopened": true
+  }
+}

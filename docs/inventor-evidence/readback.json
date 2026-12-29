@@ -1,0 +1,13 @@
+{
+  "inspect.summary": "ok",
+  "validate.check": "ok",
+  "inspect.bodies": "ok",
+  "plate.verify": "ok",
+  "analyze.summary": "ok",
+  "view.iso": {
+    "orientation": "iso"
+  },
+  "view.fit": {
+    "orientation": "fit"
+  }
+}

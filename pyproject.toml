@@ -1,0 +1,37 @@
+[project]
+name = "formweave"
+version = "0.1.0"
+description = "Local CAD MCP, engineering knowledge and native parametric adapters"
+requires-python = ">=3.12"
+license = "AGPL-3.0-only"
+dependencies = ["mcp>=1.22,<2", "pydantic>=2.10,<3", "jsonschema>=4.23", "filelock>=3.16", "httpx>=0.28,<1"]
+
+[project.optional-dependencies]
+inventor = ["pywin32>=308; sys_platform == 'win32'"]
+solidworks = ["pywin32>=308; sys_platform == 'win32'"]
+[project.scripts]
+formweave = "formweave.__main__:main"
+
+[dependency-groups]
+dev = ["pytest>=8","pytest-asyncio>=0.25","ruff>=0.11"]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/formweave"]
+[tool.hatch.build.targets.wheel.force-include]
+"skills/cad-design" = "formweave/data"
+"examples" = "formweave/examples"
+"addin/FusionDesignBridge" = "formweave/addin/FusionDesignBridge"
+"NOTICE.md" = "formweave/NOTICE.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+[tool.ruff]
+target-version = "py312"
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I"]

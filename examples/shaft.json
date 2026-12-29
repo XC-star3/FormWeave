@@ -1,0 +1,177 @@
+{
+  "version": "1.0",
+  "name": "shaft",
+  "units": "mm",
+  "parameters": {
+    "head_radius": 10,
+    "shoulder": 20,
+    "drop": 4,
+    "tail": 35,
+    "bevel": 1
+  },
+  "steps": [
+    {
+      "id": "profile",
+      "operation": "sketch.create",
+      "name": "Profile"
+    },
+    {
+      "operation": "sketch_geometry.line",
+      "sketch": "Profile",
+      "start": [
+        0,
+        0
+      ],
+      "end": [
+        0,
+        10
+      ],
+      "id": "line0"
+    },
+    {
+      "operation": "sketch_geometry.line",
+      "sketch": "Profile",
+      "start": [
+        0,
+        10
+      ],
+      "end": [
+        20,
+        10
+      ],
+      "id": "line1"
+    },
+    {
+      "operation": "sketch_geometry.line",
+      "sketch": "Profile",
+      "start": [
+        20,
+        10
+      ],
+      "end": [
+        20,
+        6
+      ],
+      "id": "line2"
+    },
+    {
+      "operation": "sketch_geometry.line",
+      "sketch": "Profile",
+      "start": [
+        20,
+        6
+      ],
+      "end": [
+        55,
+        6
+      ],
+      "id": "line3"
+    },
+    {
+      "operation": "sketch_geometry.line",
+      "sketch": "Profile",
+      "start": [
+        55,
+        6
+      ],
+      "end": [
+        55,
+        0
+      ],
+      "id": "line4"
+    },
+    {
+      "operation": "sketch_geometry.line",
+      "sketch": "Profile",
+      "start": [
+        55,
+        0
+      ],
+      "end": [
+        0,
+        0
+      ],
+      "id": "line5"
+    },
+    {
+      "id": "dim_head_radius",
+      "operation": "dimensions.distance",
+      "sketch": "Profile",
+      "entities": [
+        "@line0.entities.0.startSketchPoint",
+        "@line0.entities.0.endSketchPoint"
+      ],
+      "orientation": "y",
+      "value": "$head_radius",
+      "text": [
+        -4,
+        5
+      ]
+    },
+    {
+      "id": "dim_shoulder",
+      "operation": "dimensions.distance",
+      "sketch": "Profile",
+      "entities": [
+        "@line1.entities.0.startSketchPoint",
+        "@line1.entities.0.endSketchPoint"
+      ],
+      "orientation": "x",
+      "value": "$shoulder",
+      "text": [
+        10,
+        14
+      ]
+    },
+    {
+      "id": "dim_drop",
+      "operation": "dimensions.distance",
+      "sketch": "Profile",
+      "entities": [
+        "@line2.entities.0.startSketchPoint",
+        "@line2.entities.0.endSketchPoint"
+      ],
+      "orientation": "y",
+      "value": "$drop",
+      "text": [
+        23,
+        8
+      ]
+    },
+    {
+      "id": "dim_tail",
+      "operation": "dimensions.distance",
+      "sketch": "Profile",
+      "entities": [
+        "@line3.entities.0.startSketchPoint",
+        "@line3.entities.0.endSketchPoint"
+      ],
+      "orientation": "x",
+      "value": "$tail",
+      "text": [
+        37,
+        9
+      ]
+    },
+    {
+      "operation": "feature.revolve",
+      "sketch": "Profile",
+      "axis": "X",
+      "id": "turned"
+    },
+    {
+      "id": "finish",
+      "operation": "modify.chamfer",
+      "entities": {
+        "entity": "edge",
+        "body": "@turned.bodies.0.token",
+        "filter": {
+          "geometry": "circle",
+          "radius": "$head_radius"
+        },
+        "expected_count": 2
+      },
+      "distance": "$bevel"
+    }
+  ]
+}

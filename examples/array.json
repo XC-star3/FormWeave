@@ -1,0 +1,107 @@
+{
+  "version": "1.0",
+  "name": "array",
+  "units": "mm",
+  "parameters": {
+    "columns": {
+      "value": 3,
+      "unit": ""
+    },
+    "rows": {
+      "value": 2,
+      "unit": ""
+    },
+    "step_x": 20,
+    "step_y": 20
+  },
+  "steps": [
+    {
+      "id": "base",
+      "operation": "create_plate",
+      "length": 100,
+      "width": 80,
+      "thickness": 8
+    },
+    {
+      "id": "top",
+      "operation": "construction.plane",
+      "plane": "XY",
+      "distance": 8
+    },
+    {
+      "id": "seed",
+      "operation": "sketch.create",
+      "plane": "@top.token",
+      "name": "Seed"
+    },
+    {
+      "id": "ref",
+      "operation": "sketch.describe",
+      "sketch": "Seed"
+    },
+    {
+      "id": "pt",
+      "operation": "sketch_geometry.point",
+      "sketch": "Seed",
+      "point": [
+        20,
+        20
+      ]
+    },
+    {
+      "id": "offset_x",
+      "operation": "dimensions.distance",
+      "entities": [
+        "@ref.points.0.token",
+        "@pt.entities.0.token"
+      ],
+      "sketch": "Seed",
+      "orientation": "x",
+      "text": [
+        10,
+        25
+      ],
+      "value": 20
+    },
+    {
+      "id": "offset_y",
+      "operation": "dimensions.distance",
+      "entities": [
+        "@ref.points.0.token",
+        "@pt.entities.0.token"
+      ],
+      "sketch": "Seed",
+      "orientation": "y",
+      "text": [
+        25,
+        10
+      ],
+      "value": 20
+    },
+    {
+      "id": "drill",
+      "operation": "hole.through",
+      "points": [
+        "@pt.entities.0.token"
+      ],
+      "diameter": 5,
+      "participants": [
+        "@base.token"
+      ]
+    },
+    {
+      "id": "grid",
+      "operation": "pattern.rectangular",
+      "entities": [
+        "@drill.token"
+      ],
+      "axis": "X",
+      "count": "$columns",
+      "spacing": "$step_x",
+      "second_axis": "Y",
+      "second_count": "$rows",
+      "second_spacing": "$step_y",
+      "name": "Grid"
+    }
+  ]
+}

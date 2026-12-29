@@ -1,0 +1,97 @@
+{
+  "robustness": [
+    {
+      "parameter": "plate_length",
+      "passed": true,
+      "size_mm": [
+        [
+          160.0,
+          80.00000000000001,
+          8.0
+        ]
+      ],
+      "restored": true
+    }
+  ],
+  "snapshot_fields": [
+    "bodies",
+    "parameters_mm"
+  ],
+  "history": [
+    120,
+    160,
+    120
+  ],
+  "geometry": {
+    "items": [
+      {
+        "type": 67119408,
+        "kind": "face",
+        "body": 1,
+        "index": 8
+      },
+      {
+        "type": 67119408,
+        "kind": "face",
+        "body": 1,
+        "index": 9
+      },
+      {
+        "type": 67119408,
+        "kind": "face",
+        "body": 1,
+        "index": 10
+      },
+      {
+        "type": 67119408,
+        "kind": "face",
+        "body": 1,
+        "index": 11
+      }
+    ]
+  },
+  "mass": {
+    "mass_kg": 0.07572353984648406,
+    "volume_mm3": 75723.53984648405,
+    "area_mm2": 22665.39816339745,
+    "center_mm": [
+      60.00000000000376,
+      40.0,
+      4.000000000000001
+    ],
+    "material": "常规"
+  },
+  "review": {
+    "bindings_mm": {
+      "hole_diameter": 6.0,
+      "hole_margin": 10.0,
+      "plate_thickness": 8.0
+    },
+    "process": "cnc",
+    "profile": "generic",
+    "features": {
+      "bore": {
+        "kind": "hole",
+        "metrics": {
+          "depth_over_diameter": 1.333333333,
+          "radial_web_mm": 7.0
+        },
+        "findings": []
+      }
+    },
+    "review_count": 0,
+    "scope": "Declared dimensions only. No CAM, strength, slicer or supplier approval."
+  },
+  "background_stock": {
+    "steps": 25,
+    "volume_mm3": 24378.758991856666
+  },
+  "connection": {
+    "inventor": {
+      "connected": true,
+      "version": "2027.1",
+      "active": null,
+      "documents": 0
+    }
+  }
+}

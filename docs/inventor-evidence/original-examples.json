@@ -1,0 +1,181 @@
+{
+  "assembly.json": {
+    "state": "completed",
+    "features": null,
+    "sketch_status": null,
+    "volume_mm3": [],
+    "joints": [
+      {
+        "name": "Pivot",
+        "kind": 102402,
+        "health": 11778,
+        "first": "Base",
+        "second": "Rotor"
+      }
+    ],
+    "bom": {
+      "bom": {
+        "Base": 1,
+        "Rotor": 1
+      },
+      "paths": {
+        "Base": [
+          "Base"
+        ],
+        "Rotor": [
+          "Rotor"
+        ]
+      },
+      "suppressed": [],
+      "scope": "Leaf occurrences, stopping at declared purchase boundaries"
+    }
+  },
+  "bracket.json": {
+    "state": "completed",
+    "features": [
+      {
+        "name": "拉伸1",
+        "health": 11778
+      },
+      {
+        "name": "孔1",
+        "health": 11778
+      }
+    ],
+    "sketch_status": [
+      51714,
+      51716
+    ],
+    "volume_mm3": [
+      14037.942495882678
+    ],
+    "joints": null
+  },
+  "bushing.json": {
+    "state": "completed",
+    "features": [
+      {
+        "name": "拉伸1",
+        "health": 11778
+      },
+      {
+        "name": "拉伸2",
+        "health": 11778
+      }
+    ],
+    "sketch_status": [
+      51714,
+      51714
+    ],
+    "volume_mm3": [
+      12644.910430698917
+    ],
+    "joints": null
+  },
+  "cube.json": {
+    "state": "completed",
+    "features": [
+      {
+        "name": "拉伸1",
+        "health": 11778
+      }
+    ],
+    "sketch_status": [
+      51713
+    ],
+    "volume_mm3": [
+      1000.0
+    ],
+    "joints": null
+  },
+  "enclosure.json": {
+    "state": "completed",
+    "features": [
+      {
+        "name": "拉伸1",
+        "health": 11778
+      },
+      {
+        "name": "圆角1",
+        "health": 11778
+      },
+      {
+        "name": "Shell_Inside",
+        "health": 11778
+      }
+    ],
+    "sketch_status": [
+      51713
+    ],
+    "volume_mm3": [
+      30716.106096521045
+    ],
+    "joints": null
+  },
+  "flange.json": {
+    "state": "completed",
+    "features": [
+      {
+        "name": "Flange_Base",
+        "health": 11778
+      },
+      {
+        "name": "Bolt_Hole",
+        "health": 11778
+      },
+      {
+        "name": "Bolt_Circle",
+        "health": 11778
+      }
+    ],
+    "sketch_status": [
+      51713,
+      51713
+    ],
+    "volume_mm3": [
+      38855.21793959856
+    ],
+    "joints": null
+  },
+  "mounting-plate.json": {
+    "state": "completed",
+    "features": [
+      {
+        "name": "拉伸1",
+        "health": 11778
+      },
+      {
+        "name": "孔1",
+        "health": 11778
+      },
+      {
+        "name": "圆角1",
+        "health": 11778
+      }
+    ],
+    "sketch_status": [
+      51713,
+      51713
+    ],
+    "volume_mm3": [
+      75723.53984648405
+    ],
+    "joints": null
+  },
+  "shaft.json": {
+    "state": "completed",
+    "features": [
+      {
+        "name": "旋转1",
+        "health": 11778
+      }
+    ],
+    "sketch_status": [
+      51714
+    ],
+    "volume_mm3": [
+      10241.592050702728
+    ],
+    "joints": null
+  }
+}

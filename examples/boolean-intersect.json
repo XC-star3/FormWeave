@@ -1,0 +1,67 @@
+{
+  "version": "1.0",
+  "name": "boolean-intersect",
+  "units": "mm",
+  "parameters": {},
+  "steps": [
+    {
+      "id": "A",
+      "operation": "sketch.create",
+      "name": "A"
+    },
+    {
+      "id": "A_box",
+      "operation": "sketch_geometry.rectangle",
+      "sketch": "A",
+      "start": [
+        0,
+        0
+      ],
+      "end": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "A_body",
+      "operation": "feature.extrude",
+      "sketch": "A",
+      "distance": 10,
+      "name": "Solid_A"
+    },
+    {
+      "id": "B",
+      "operation": "sketch.create",
+      "name": "B"
+    },
+    {
+      "id": "B_box",
+      "operation": "sketch_geometry.rectangle",
+      "sketch": "B",
+      "start": [
+        5,
+        0
+      ],
+      "end": [
+        15,
+        10
+      ]
+    },
+    {
+      "id": "B_body",
+      "operation": "feature.extrude",
+      "sketch": "B",
+      "distance": 10,
+      "name": "Solid_B"
+    },
+    {
+      "id": "combine",
+      "operation": "boolean.intersect",
+      "target": "@A_body.bodies.0.token",
+      "tools": [
+        "@B_body.bodies.0.token"
+      ],
+      "keep": false
+    }
+  ]
+}

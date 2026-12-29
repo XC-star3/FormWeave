@@ -1,0 +1,84 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Version",
+      "type": "string"
+    },
+    "name": {
+      "default": "Part",
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Name",
+      "type": "string"
+    },
+    "units": {
+      "default": "mm",
+      "enum": [
+        "mm",
+        "cm",
+        "in"
+      ],
+      "title": "Units",
+      "type": "string"
+    },
+    "intent": {
+      "default": "part",
+      "enum": [
+        "part",
+        "assembly",
+        "hybrid"
+      ],
+      "title": "Intent",
+      "type": "string"
+    },
+    "parameters": {
+      "additionalProperties": true,
+      "maxProperties": 100,
+      "title": "Parameters",
+      "type": "object"
+    },
+    "steps": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "maxItems": 100,
+      "minItems": 1,
+      "title": "Steps",
+      "type": "array"
+    },
+    "strict": {
+      "default": false,
+      "title": "Strict",
+      "type": "boolean"
+    },
+    "exceptions": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Exceptions",
+      "type": "object"
+    },
+    "review": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Review"
+    }
+  },
+  "required": [
+    "steps"
+  ],
+  "title": "Design",
+  "type": "object"
+}
